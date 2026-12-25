@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v19.27.35] - 2026-12-25
+
+### Changed
+
+- Updated backend and frontend dependencies, including node-vault 0.13.0, ioredis 6.2.0, MQTT.js 5.18.1, Material UI 9.6.0, jsdom 31.3.0 and Playwright 1.66.1. Both projects retain TypeScript 6.0.3.
+
+### Added
+
+- Added a dashboard regression test using jsdom media query events to verify the timer heading and countdown link across the mobile breakpoint.
+
 ## [v19.27.34] - 2026-11-14
 
 ### Changed
